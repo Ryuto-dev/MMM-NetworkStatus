@@ -65,6 +65,17 @@ Then add it to the `modules` array in `~/MagicMirror/config/config.js`:
 
 Restart MagicMirror and you are done.
 
+### Update
+
+```bash
+cd ~/MagicMirror/modules/MMM-NetworkStatus
+git pull
+```
+
+There are no npm dependencies to reinstall. Then **restart MagicMirror²** to pick up the new version —
+a page reload alone keeps the old `node_helper.js` and `lib/` code running, so backend changes only
+take effect after a restart.
+
 ### Recommended: install the official Ookla Speedtest CLI
 
 The module works out of the box, but for the most accurate numbers install the free

@@ -29,6 +29,7 @@
   },
   "homepage": "https://github.com/Ryuto-dev/MMM-NetworkStatus#readme",
   "license": "MIT",
+  "author": "Ryuto-dev",
   "engines": {
     "node": ">=18.0.0"
   },
