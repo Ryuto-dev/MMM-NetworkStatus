@@ -72,8 +72,9 @@ cd ~/MagicMirror/modules/MMM-NetworkStatus
 git pull
 ```
 
-There are no npm dependencies to reinstall; restart MagicMirror² (or reload the mirror page) to pick
-up the new version.
+There are no npm dependencies to reinstall. Then **restart MagicMirror²** to pick up the new version —
+a page reload alone keeps the old `node_helper.js` and `lib/` code running, so backend changes only
+take effect after a restart.
 
 ### Recommended: install the official Ookla Speedtest CLI
 
